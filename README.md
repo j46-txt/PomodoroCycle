@@ -32,6 +32,6 @@ The timer supports customizable focus and break intervals with automated cycle t
 
 ## About
 
-PomodoroCycle was developed as a personal project to explore front-end development while building a practical tool for everyday study sessions.
+PomodoroCycle was developed as a personal project to explore front-end development while building a practical tool for study sessions.
 
 This repository is no longer actively maintained.
